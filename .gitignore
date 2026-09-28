@@ -109,3 +109,5 @@ ENV/
 datasets/
 examples/
 tests/
+.DS_Store
+._*
