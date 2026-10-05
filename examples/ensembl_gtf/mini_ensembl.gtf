@@ -1,0 +1,6 @@
+## Synthetic Ensembl-style GTF for testing annotator; coordinates and IDs are illustrative.
+chr1	example	transcript	101	180	.	+	.	gene_id "ENSG_EXAMPLE_1"; transcript_id "ENST_EXAMPLE_1"; gene_name "EXAMPLE1"; gene_biotype "protein_coding"; transcript_biotype "protein_coding";
+chr1	example	exon	101	180	.	+	.	gene_id "ENSG_EXAMPLE_1"; transcript_id "ENST_EXAMPLE_1"; gene_name "EXAMPLE1"; gene_biotype "protein_coding"; transcript_biotype "protein_coding"; exon_number "1";
+chr1	example	five_prime_utr	101	110	.	+	.	gene_id "ENSG_EXAMPLE_1"; transcript_id "ENST_EXAMPLE_1"; gene_name "EXAMPLE1"; gene_biotype "protein_coding"; transcript_biotype "protein_coding";
+chr1	example	CDS	111	170	.	+	0	gene_id "ENSG_EXAMPLE_1"; transcript_id "ENST_EXAMPLE_1"; gene_name "EXAMPLE1"; gene_biotype "protein_coding"; transcript_biotype "protein_coding";
+chr1	example	three_prime_utr	171	180	.	+	.	gene_id "ENSG_EXAMPLE_1"; transcript_id "ENST_EXAMPLE_1"; gene_name "EXAMPLE1"; gene_biotype "protein_coding"; transcript_biotype "protein_coding";
