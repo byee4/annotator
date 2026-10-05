@@ -5,6 +5,20 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 
 ## [Unreleased]
 
+### Added
+- A small Ensembl-format GTF, generated gffutils database, and BED example
+  with a test that verifies the database matches its source GTF.
+
+### Fixed
+- Accept either `transcript_type`/`gene_type` or
+  `transcript_biotype`/`gene_biotype` attributes when annotating GTF databases,
+  so coding regions are not misclassified when the selected format uses the
+  other pair of keys.
+
+### Tests
+- Cover protein-coding annotations from GENCODE-style and Ensembl-style GTF
+  records, including transcripts without a separate gene feature.
+
 
 ## [0.1.0] - 2022-11-21
 ### Changed
@@ -76,4 +90,3 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 - README now contains examples and default priorities/params
 
 [Unreleased]: https://github.com/byee4/annotator...HEAD
-
